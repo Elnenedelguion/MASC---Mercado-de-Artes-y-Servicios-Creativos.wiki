@@ -14,13 +14,11 @@ MINUTA
 
 PENDIENTES
 
-* Creación carpeta GOOGLE DRIVE.
 * Definir los requerimientos del software----» Todos 
 * Investigar movimientos emergentes en el mercado ----» Todos 
 
 PROXIMA REUNIÓN
-
-a establecer.-
+24 de abril de 2024.-
 
 # Dailys    
 ## 24 de abril de 2024
