@@ -3,4 +3,4 @@
 * [Integrantes del grupo](https://github.com/Elnenedelguion/MOD-PROGRAM-WEB-2024/wiki/Integrantes-del-grupo)
 * [Documentación](https://github.com/Elnenedelguion/MOD-PROGRAM-WEB-2024/wiki/documentacion)
 * [Minutas de reuniones](https://github.com/Elnenedelguion/MOD-PROGRAM-WEB-2024/wiki/minutas-de-reuniones)
-  * [Minutas de reuniones 2024 ‐ E Commerce](https://github.com/Elnenedelguion/MOD-PROGRAM-WEB-2024/wiki/Minutas-de-reuniones-2024-E-Commerce)
+  * [Minutas de reuniones 2024 ‐ E Commerce](https://github.com/Elnenedelguion/MOD-PROGRAM-WEB-2024/wiki/Minutas-de-reuniones-2024-%E2%80%90-E-Commerce)
