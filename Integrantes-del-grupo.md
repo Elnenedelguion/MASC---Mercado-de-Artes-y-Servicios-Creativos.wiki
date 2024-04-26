@@ -3,7 +3,7 @@ Estas son las personas que  hacen posible M.A.S.C
 # Ciclo lectivo 2024
 
 * Rodriguez, Maria Alejandra.
-* Suarez, Flavia.
+* Suarez Bonahora, Flavia.
 * Meier, Iván.
 * Oliverio, Arce.
 * Chaumont, Giselle.
