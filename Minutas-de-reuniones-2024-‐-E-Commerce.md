@@ -20,6 +20,26 @@ PENDIENTES
 PROXIMA REUNIÓN
 24 de abril de 2024.-
 
-# Dailys    
-## 24 de abril de 2024
+# Dailys   
+
+# Daily Meeting SPRINT 0  
+## 17 de Abril de 2024
+
+### Resumen de videollamada 24/ABR/24
+Tiempo dedicado: 1 hora
+
+
+MINUTA
+* Revisión de tareas faltantes para el Sprint.
+* Puesta en común entre todos los integrantes sobre cómo se llevará a cabo este Sprint.
+* Se asume compromiso y responsabilidad de cada uno para desarrollar las tareas planteadas.
+* Charla sobre métodos de organización y de comunicación para un mejor desempeño del team.
+* Se plantea trabajar sobre las historias de usuarios y los requerimientos de software.
+* Se acuerda subir las historias en el kanban y actualizar el documento IEEE830 con su respectiva nomenclatura. 
+
+PENDIENTES
+* Sin pendientes hasta el próximo sprint
+
+PROXIMA REUNIÓN
+2 de mayo de 2024.-
 
