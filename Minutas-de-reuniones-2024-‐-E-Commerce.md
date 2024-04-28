@@ -23,7 +23,7 @@ PROXIMA REUNIÓN
 # Dailys   
 
 # Daily Meeting SPRINT 0  
-## 17 de Abril de 2024
+## 24 de Abril de 2024
 
 ### Resumen de videollamada 24/ABR/24
 Tiempo dedicado: 1 hora
