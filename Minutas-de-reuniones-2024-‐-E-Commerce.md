@@ -50,6 +50,7 @@ MINUTA
 * Destacamos puntos de se vio en clases de esa semana sobre las siguientes actividades a realizar.
 * Evacuamos dudas sobre las versiones de Django, Python y angular.
 * Planeamos las próximas reuniones.
+
 PENDIENTES
 * Subir el proyecto de Angular!
 
