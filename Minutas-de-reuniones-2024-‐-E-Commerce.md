@@ -46,9 +46,9 @@ PENDIENTES
 ## 02 de Mayo de 2024
 MINUTA
 
-* Este día por cuestiones de tiempo, la comunicación fue por whatsapp.
-* Destacamos puntos de se vio en clases de esa semana sobre las siguientes actividades a realizar.
-* Evacuamos dudas sobre las versiones de Django, Python y angular.
+* Este día por cuestiones de tiempo, la comunicación fue por WhatsApp.
+* Destacamos puntos de lo que se vio en clases de esa semana sobre las siguientes actividades a realizar.
+* Evacuamos dudas sobre las versiones de Django, Python y angular, de manera que todos trabajemos con las mismas versiones.
 * Planeamos las próximas reuniones.
 
 PENDIENTES
@@ -64,9 +64,9 @@ Tiempo dedicado: 1.30 hora
 MINUTA
 
 * Nos reunimos en video llamada. Nos demoramos mas días de lo planeado por cuestiones de tiempo libre de cada integrante.
-* Se verifica que este realizado el pendiente anterior (proyecto de Agular)
+* Se verifica que este realizado el pendiente anterior (proyecto de Angular)
 * Se planea el siguiente sprint de tal manera que cada integrante, tenga su tarea y responsabilidad por igual.
-* Se decide que Scrum Master sigue siendo el mismo que el sprint anterior.
+* Se decide que el Scrum Master, por el momento, siga siendo el mismo que el sprint anterior.
 * Se decide en este Sprint, tener reuniones más seguidas ya sea por meet u otro medio.
 
 
@@ -76,10 +76,10 @@ Resumen de 08/mayo/24
 
 MINUTA
 
-* Este día por cuestiones de tiempo, la comunicación fue por whatsapp.
+* Este día por cuestiones de tiempo, la comunicación fue por WhatsApp.
 * Verificamos las observaciones del sprint anterior, para su corrección.
 * Se divide el grupo en 5 integrantes para trabajar en back y 5 en front.
 * Se llega acuerdo de crear dos rama mas (back-front) para trabajar lo más ordenado posible.
-* Estas Ultimas reuniones, sentimos que el grupo se va ordenando, nos vamos conociendo cada vez más y eso hace que el equipo tenga un mejor ritmo.
+* En estas ultimas reuniones, sentimos que el grupo se va ordenando, nos vamos conociendo cada vez más y eso hace que el equipo tenga un mejor ritmo.
 
 
