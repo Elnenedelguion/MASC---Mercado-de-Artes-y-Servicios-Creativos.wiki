@@ -50,7 +50,7 @@ PENDIENTES
 MINUTA
 * Este día por cuestiones de tiempo, la comunicación fue por WhatsApp.
 * Destacamos puntos de lo que se vio en clases de esa semana sobre las siguientes actividades a realizar.
-* Evacuamos dudas sobre las versiones de Django, Python y angular, de manera que todos trabajemos con las mismas versiones.
+* Evacuamos dudas sobre las versiones de Django, Python y Angular, de manera que todos trabajemos con las mismas versiones.
 * Planeamos las próximas reuniones.
 
 PENDIENTES
@@ -84,6 +84,6 @@ MINUTA
 * Verificamos las observaciones del sprint anterior, para su corrección.
 * Se divide el grupo en 5 integrantes para trabajar en back y 5 en front.
 * Se llega acuerdo de crear dos rama mas (back-front) para trabajar lo más ordenado posible.
-* En estas ultimas reuniones, sentimos que el grupo se va ordenando, nos vamos conociendo cada vez más y eso hace que el equipo tenga un mejor ritmo.
+* En estas últimas reuniones, sentimos que el grupo se va ordenando, nos vamos conociendo cada vez más y eso hace que el equipo tenga un mejor ritmo.
 
 
