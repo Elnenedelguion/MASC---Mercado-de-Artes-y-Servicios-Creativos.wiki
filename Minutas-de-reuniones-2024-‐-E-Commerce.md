@@ -87,53 +87,61 @@ MINUTA
 * En estas últimas reuniones, sentimos que el grupo se va ordenando, nos vamos conociendo cada vez más y eso hace que el equipo tenga un mejor ritmo.
 
 
-Daily Meeting SPRINT 1
-09 de Mayo de 2024
+# Daily Meeting SPRINT 1
+## 09 de Mayo de 2024
 
 Resumen del 09/mayo/24
 
 MINUTA
 
-Revisión de avances hasta el momento en ambas ramas (back y front).
-Discusión sobre posibles obstáculos y soluciones para completar las tareas restantes.
-Asignación de recursos adicionales para tareas críticas que requieran más atención.
-Confirmación de fechas límite para completar las actividades pendientes.
-Reiteración del compromiso de cada miembro del equipo para lograr los objetivos del Sprint.
-Daily Meeting SPRINT 1
-10 de Mayo de 2024
+* Revisión de avances hasta el momento en ambas ramas (back y front).
+* Discusión sobre posibles obstáculos y soluciones para completar las tareas restantes.
+* Asignación de recursos adicionales para tareas críticas que requieran más atención.
+* Confirmación de fechas límite para completar las actividades pendientes.
+* Reiteración del compromiso de cada miembro del equipo para lograr los objetivos del Sprint.
+
+
+# Daily Meeting SPRINT 1
+## 10 de Mayo de 2024
 
 Resumen del 10/mayo/24
 
 MINUTA
 
-Actualización sobre el progreso de cada equipo en sus respectivas ramas (back y front).
-Resolución de problemas surgidos durante el desarrollo y apoyo mutuo entre los miembros del equipo.
-Revisión de las tareas pendientes y asignación de recursos para su finalización.
-Confirmación de la fecha de cierre del Sprint y la preparación para la revisión del trabajo realizado.
-Daily Meeting SPRINT 1
-11 de Mayo de 2024
+* Actualización sobre el progreso de cada equipo en sus respectivas ramas (back y front).
+* Resolución de problemas surgidos durante el desarrollo y apoyo mutuo entre los miembros del equipo.
+* Revisión de las tareas pendientes y asignación de recursos para su finalización.
+* Confirmación de la fecha de cierre del Sprint y la preparación para la revisión del trabajo realizado.
+
+
+# Daily Meeting SPRINT 1
+## 11 de Mayo de 2024
 
 Resumen del 11/mayo/24
 
 MINUTA
 
-Última revisión del progreso del Sprint y confirmación de que todas las tareas estén en camino de ser completadas.
-Ajustes finales en el trabajo realizado para asegurar la calidad y coherencia.
-Preparativos para la revisión final del Sprint y la presentación del trabajo realizado.
-Confirmación de que se hayan cumplido todas las expectativas y requisitos establecidos para el Sprint.
-Daily Meeting SPRINT 1
-12 de Mayo de 2024
+* Última revisión del progreso del Sprint y confirmación de que todas las tareas estén en camino de ser completadas.
+* Ajustes finales en el trabajo realizado para asegurar la calidad y coherencia.
+* Preparativos para la revisión final del Sprint y la presentación del trabajo realizado.
+* Confirmación de que se hayan cumplido todas las expectativas y requisitos establecidos para el Sprint.
+
+
+# Daily Meeting SPRINT 1
+## 12 de Mayo de 2024
 
 Resumen del 12/mayo/24
 
 MINUTA
 
-Revisión final del trabajo completado y confirmación de que todas las tareas estén finalizadas.
-Preparación de la presentación para la revisión del Sprint.
-Discusión sobre lecciones aprendidas durante el Sprint y posibles mejoras para futuros Sprints.
-Agradecimientos a todos los miembros del equipo por su arduo trabajo y colaboración.
-Daily Meeting SPRINT 1
-13 de Mayo de 2024
+* Revisión final del trabajo completado y confirmación de que todas las tareas estén finalizadas.
+* Preparación de la presentación para la revisión del Sprint.
+* Discusión sobre lecciones aprendidas durante el Sprint y posibles mejoras para futuros Sprints.
+* Agradecimientos a todos los miembros del equipo por su arduo trabajo y colaboración.
+
+
+# Daily Meeting SPRINT 1
+## 13 de Mayo de 2024
 
 Resumen del 13/mayo/24
 
