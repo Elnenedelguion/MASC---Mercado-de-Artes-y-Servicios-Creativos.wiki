@@ -1,4 +1,4 @@
-# Sprint Planning   
+# Sprint Planning Sprint 0 - 2024
 ## 17 de Abril de 2024
 
 ### Sprint Planning | integrado por el equipo en su conjunto
@@ -39,6 +39,8 @@ MINUTA
 
 PENDIENTES
 * Sin pendientes hasta el próximo sprint
+
+# Sprint Planning Sprint 1 2024
 
 # Dailys   
 
@@ -140,10 +142,15 @@ MINUTA
 * Agradecimientos a todos los miembros del equipo por su arduo trabajo y colaboración.
 
 
-# Daily Meeting SPRINT 1
+# SPRINT 01 REVIEW 2024
 ## 13 de Mayo de 2024
 
-Resumen del 13/mayo/24
 
 MINUTA
+* Equipo Back ----» En el lado del backend, actualizamos nuestro modelo DER para asegurarnos de que todo estuviera en sintonía con lo que necesitábamos. A posterior, creamos nuestros modelos de datos utilizando Python y Django, y los vinculamos al Admin de Django para poder hacer nuestra base de datos. Además, configuramos un superusuario para acceder al Admin y compartimos las credenciales para que todos estén en la misma página.
+
+* Equipo Front ----» En cuanto al frontend, construimos nuestra aplicación web SPA desde cero, siguiendo la maqueta que teníamos. Creamos componentes para todas las vistas del formulario, establecimos un sistema de rutas para movernos por la aplicación y desarrollamos formularios reactivos. Finalmente, implementamos el enlace de datos entre los componentes y los templates, y servicios que proveen de datos a nuestros componentes.
+
+* Gestión del proyecto ----» En el área de gestión de proyecto definimos nuestros issues basándonos en las historias de usuario y las tareas del sprint, y establecimos un esquema de branching que hizo que trabajar en equipo fuera mucho más fácil. Creamos el milestone para el sprint, hicimos confirmaciones regularmente y mantuvimos nuestro kanban actualizado para que todos supieran en qué estábamos trabajando. Y, por último, pero no menos importante, documentamos nuestras ceremonias de planning, review y retrospective. Sin olvidar de mantener al día nuestro documento de proyecto IEEE830 para que todos estén al tanto de lo que está sucediendo en nuestro equipo.
+
 
