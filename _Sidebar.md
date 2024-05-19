@@ -1,6 +1,7 @@
 * [Home](https://github.com/Elnenedelguion/MOD-PROGRAM-WEB-2024/wiki)
 * [Repositorio-anterior-(full-stack-2022)-enlace](https://github.com/Elnenedelguion/MOD-PROGRAM-WEB-2024/wiki/Repositorio-anterior-(full-stack-2022)-%E2%80%90-enlace)
 * [Integrantes del grupo](https://github.com/Elnenedelguion/MOD-PROGRAM-WEB-2024/wiki/Integrantes-del-grupo)
+* [Guía para un trabajo en equipo efectivo](https://github.com/Elnenedelguion/MOD-PROGRAM-WEB-2024/wiki/Gu%C3%ADa-para-un-Trabajo-en-Equipo-Efectivo)
 * [Documentación](https://github.com/Elnenedelguion/MOD-PROGRAM-WEB-2024/wiki/Documentaci%C3%B3n)
 * [Minutas de reuniones](https://github.com/Elnenedelguion/MOD-PROGRAM-WEB-2024/wiki/minutas-de-reuniones)
   * [Minutas de reuniones 2024 ‐ E Commerce](https://github.com/Elnenedelguion/MOD-PROGRAM-WEB-2024/wiki/Minutas-de-reuniones-2024-%E2%80%90-E-Commerce)
