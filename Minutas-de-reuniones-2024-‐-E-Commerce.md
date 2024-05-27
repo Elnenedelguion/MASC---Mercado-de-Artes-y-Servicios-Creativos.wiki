@@ -174,7 +174,7 @@ MINUTA
 ## 26 de mayo de 2024
 
 
-### Sprint Planning 
+### Daily Meeting
 
 MINUTA.
 
