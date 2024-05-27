@@ -5,11 +5,14 @@ Estas son las personas que  hacen posible M.A.S.C
 * Rodriguez, Maria Alejandra.
 * Suarez Bonahora, Flavia.
 * Meier, Iván.
-* Oliverio, Arce.
 * Chaumont, Giselle.
 * Ruiz, Natalia.
 * Medina, Pablo.
-* Rinaudo, Luciano.
 * Iuorio, Eduardo.
 * Garay, Diego.
+
+
+# No prosiguen
+* Rinaudo, Luciano.
+* Oliverio, Arce.
 
