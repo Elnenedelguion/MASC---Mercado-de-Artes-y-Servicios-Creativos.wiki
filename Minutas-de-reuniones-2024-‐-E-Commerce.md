@@ -154,3 +154,34 @@ MINUTA
 * Gestión del proyecto ----» En el área de gestión de proyecto definimos nuestros issues basándonos en las historias de usuario y las tareas del sprint, y establecimos un esquema de branching que hizo que trabajar en equipo fuera mucho más fácil. Creamos el milestone para el sprint, hicimos confirmaciones regularmente y mantuvimos nuestro kanban actualizado para que todos supieran en qué estábamos trabajando. Y, por último, pero no menos importante, documentamos nuestras ceremonias de planning, review y retrospective. Sin olvidar de mantener al día nuestro documento de proyecto IEEE830 para que todos estén al tanto de lo que está sucediendo en nuestro equipo.
 
 
+# Sprint Planning Sprint 02 - 2024
+## 20 de mayo de 2024
+
+
+### Sprint Planning 
+
+MINUTA
+
+* Repaso del proyecto: IMPLEMENTACIÓN FRONTEND - BACKEND SPRINT EN CURSO
+* Revisión de tareas pendientes para el Sprint.
+* Verificamos las observaciones del sprint anterior, para su corrección.
+* Revisión de avances hasta el momento en ambas ramas (back y front).
+* Discusión sobre posibles obstáculos y soluciones para completar las tareas restantes.
+
+
+
+# Sprint Planning Sprint 02 - 2024
+## 26 de mayo de 2024
+
+
+### Sprint Planning 
+
+MINUTA.
+
+* La comunicación se realiza con algunos integrantes mediante whatsapp siendo Iuorio, Eduardo - Garay Diego - Rodriguez Alejandra.
+* Revisión de avances hasta el momento en ambas ramas (back y front).
+* Confirmación de fechas límite para completar las actividades del presente sprint.
+* Confirmación de la fecha de cierre del Sprint y la preparación para la revisión del trabajo realizado.
+
+
+
