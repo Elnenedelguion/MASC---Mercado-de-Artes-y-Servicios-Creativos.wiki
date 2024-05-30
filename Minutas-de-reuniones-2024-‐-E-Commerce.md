@@ -171,7 +171,7 @@ MINUTA
 
 
 # Sprint Planning Sprint 02 - 2024
-## 26 de mayo de 2024
+## 20 de mayo de 2024
 
 
 ### Daily Meeting
@@ -182,6 +182,33 @@ MINUTA.
 * Revisión de avances hasta el momento en ambas ramas (back y front).
 * Confirmación de fechas límite para completar las actividades del presente sprint.
 * Confirmación de la fecha de cierre del Sprint y la preparación para la revisión del trabajo realizado.
+
+
+# Daily Meeting - Sprint 02 - 2024
+## 24 de mayo de 2024
+
+
+### Daily Meeting
+
+MINUTA.
+
+* La comunicación se realiza mediante meet siendo Iuorio, Eduardo - Rodriguez Alejandra.
+* Revisión de avances hasta el momento en ambas ramas (back y front).
+* A la espera de respuesta de los integrantes restantes.
+* Confirmación de la fecha de cierre del Sprint y la preparación para la revisión del trabajo realizado.
+
+# Daily Meeting - Sprint 02 - 2024
+## 28 de mayo de 2024
+
+
+### Daily Meeting
+
+MINUTA.
+
+* La comunicación se realiza mediante whatsapp siendo Iuorio, Eduardo - Rodriguez Alejandra.
+* Revisión de avances hasta el momento en rama front.
+* A la espera de respuesta de los integrantes restantes, no hay contacto, al día de la fecha con el resto de los integrantes. Se desconoce motivos.
+* Revisión de los pasos para el release.
 
 
 
