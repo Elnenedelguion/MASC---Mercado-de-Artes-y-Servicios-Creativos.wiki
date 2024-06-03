@@ -171,7 +171,7 @@ MINUTA
 
 
 # Sprint Planning Sprint 02 - 2024
-## 20 de mayo de 2024
+## 23 de mayo de 2024
 
 
 ### Daily Meeting
@@ -185,7 +185,7 @@ MINUTA.
 
 
 # Daily Meeting - Sprint 02 - 2024
-## 24 de mayo de 2024
+## 27 de mayo de 2024
 
 
 ### Daily Meeting
@@ -194,11 +194,11 @@ MINUTA.
 
 * La comunicación se realiza mediante meet siendo Iuorio, Eduardo - Rodriguez Alejandra.
 * Revisión de avances hasta el momento en ambas ramas (back y front).
-* A la espera de respuesta de los integrantes restantes.
+* A la espera de respuesta de los integrantes restantes. Confirmación Meier Iván, baja del proyecto por causas personales.
 * Confirmación de la fecha de cierre del Sprint y la preparación para la revisión del trabajo realizado.
 
 # Daily Meeting - Sprint 02 - 2024
-## 28 de mayo de 2024
+## 31 de mayo de 2024
 
 
 ### Daily Meeting
@@ -206,9 +206,22 @@ MINUTA.
 MINUTA.
 
 * La comunicación se realiza mediante whatsapp siendo Iuorio, Eduardo - Rodriguez Alejandra.
-* Revisión de avances hasta el momento en rama front.
+* Revisión de avances hasta el momento en rama front - back.
 * A la espera de respuesta de los integrantes restantes, no hay contacto, al día de la fecha con el resto de los integrantes. Se desconoce motivos.
 * Revisión de los pasos para el release.
 
 
 
+# SPRINT 02 REVIEW 2024
+## 03 de Junio de 2024
+
+
+MINUTA
+* Back-end ----» Durante el Sprint 02, nos centramos en implementar características clave en el back-end que eran cruciales para la funcionalidad de nuestra aplicación. Esto incluyó la configuración de la autenticación de usuarios, la gestión de sesiones y la integración de la base de datos con nuestras APIs. A pesar de los desafíos presentados por la reducción del equipo, logramos establecer un sistema robusto que maneja las solicitudes de manera eficiente y segura, asegurando que la información del usuario esté protegida. Además, implementamos endpoints que permiten una comunicación fluida entre el front-end y el back-end, facilitando así una experiencia de usuario sin interrupciones.
+
+* Front-end ----» En cuanto al frontend nuestro objetivo fue crear una interfaz de usuario intuitiva y atractiva que reflejara los requisitos del proyecto. Implementamos componentes Angular dinámicos que mejoran la interactividad del sitio, como formularios reactivos para el registro y el inicio de sesión, y vistas detalladas para la presentación de productos. Aseguramos que la aplicación fuera responsiva y accesible, proporcionando una experiencia de usuario consistente en diferentes dispositivos y navegadores. A través de pruebas exhaustivas, pudimos identificar y corregir errores de UI/UX, lo que resultó en una interfaz pulida y profesional lista para la entrega.
+
+* Gestión del proyecto ----» En el área de gestión de proyecto definimos nuestros issues basándonos en las historias de usuario y las tareas del sprint, y establecimos un esquema de branching que hizo que trabajar en equipo fuera mucho más fácil. Creamos el milestone para el sprint, hicimos confirmaciones regularmente y mantuvimos nuestro kanban actualizado para que todos supieran en qué estábamos trabajando. Y, por último, pero no menos importante, documentamos nuestras ceremonias de planning, review y retrospective. Sin olvidar de mantener al día nuestro documento de proyecto IEEE830 para que todos estén al tanto de lo que está sucediendo en nuestro equipo.
+
+* Reflexión 
+Este sprint ha sido una oportunidad invaluable para aprender y adaptarnos. Con cada desafío superado, hemos fortalecido nuestras habilidades y estamos mejor preparados para los próximos ciclos de desarrollo.
