@@ -1,6 +1,6 @@
 Estimado Profesor,
 
-Me dirijo a usted para informarle sobre la situación actual del proyecto de desarrollo que combina Angular con Django, en el cual originalmente participábamos 10 integrantes. Durante las fases iniciales del proyecto, Sprint 0 y Sprint 01, el equipo trabajó de manera colaborativa para alcanzar los objetivos establecidos.
+Nos dirijimos a usted para informarle sobre la situación actual del proyecto de desarrollo que combina Angular con Django, en el cual originalmente participábamos 10 integrantes. Durante las fases iniciales del proyecto, Sprint 0 y Sprint 01, el equipo trabajó de manera colaborativa para alcanzar los objetivos establecidos.
 
 Sin embargo, durante el último ciclo, Sprint 02, hemos enfrentado desafíos significativos en cuanto a la participación del equipo. Lamentablemente, solo dos miembros, Eduardo Iuorio y María Alejandra Rodríguez, han contribuido activamente al desarrollo y la implementación tanto del front-end como del back-end del proyecto. El resto del equipo no ha participado en esta fase, y a pesar de nuestros esfuerzos por comunicarnos a través de Meet y WhatsApp, no hemos recibido respuesta de su parte, con la excepción de Iván Meier, quien nos informó sobre su decisión de abandonar el proyecto.
 
