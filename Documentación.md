@@ -27,5 +27,5 @@ En este [link](https://github.com/Elnenedelguion/MOD-PROGRAM-WEB-2024/releases/t
 
 
 :small_orange_diamond: **abm_masc.sql**
-https://github.com/Elnenedelguion/MOD-PROGRAM-WEB-2024/blob/main/abm_masc.sql
+En este [link](https://github.com/Elnenedelguion/MOD-PROGRAM-WEB-2024/blob/main/abm_masc.sql) se adjunta abm_masc.sql del GRUPO M.A.S.C
 
