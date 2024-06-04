@@ -22,6 +22,6 @@ En este [link](https://docs.google.com/document/d/1dxibkVKbtN6GQ_KSCRB87KcrgXtz2
 :small_orange_diamond: **Tablero Django admin**
 En este [link](https://docs.google.com/document/d/1ONmvMrM73k-H0HxQR4vlVE1lLOUD23st/edit?usp=sharing&ouid=105320720932750339924&rtpof=true&sd=true) se adjunta word con las credenciales del superusuario.
 
-:small_orange_diamond: **RELEASE MASC 1.0**
+:small_orange_diamond: **Release MASC 1.0**
 En este [link](https://github.com/Elnenedelguion/MOD-PROGRAM-WEB-2024/releases/tag/v1.0.0) se adjunta el Release del GRUPO M.A.S.C
 
