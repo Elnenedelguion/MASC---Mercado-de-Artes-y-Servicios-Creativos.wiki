@@ -1,4 +1,3 @@
-* [Profesor Ugarte Marcos Augusto ‐‐ LEER POR FAVOR](https://github.com/Elnenedelguion/MOD-PROGRAM-WEB-2024/wiki/Profesor-Ugarte-Marcos-Augusto--%E2%80%90%E2%80%90-LEER-POR-FAVOR)
 * [Home](https://github.com/Elnenedelguion/MOD-PROGRAM-WEB-2024/wiki)
 * [Repositorio-anterior-(full-stack-2022)-enlace](https://github.com/Elnenedelguion/MOD-PROGRAM-WEB-2024/wiki/Repositorio-anterior-(full-stack-2022)-%E2%80%90-enlace)
 * [Integrantes del grupo](https://github.com/Elnenedelguion/MOD-PROGRAM-WEB-2024/wiki/Integrantes-del-grupo)
